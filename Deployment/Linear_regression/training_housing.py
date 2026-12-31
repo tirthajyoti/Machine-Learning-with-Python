@@ -27,10 +27,12 @@ if not os.path.isdir(cwd+"/data") or data_filename not in os.listdir(cwd+"/data"
 	# Save the data in local '/data' folder
 	if not os.path.isdir(cwd+"/data"):
 		os.makedirs(cwd+"/data")
-	df.to_csv("data/USA_housing.csv")
+	df.to_csv("data/USA_housing.csv", index=False)
 	print()
 else:
 	df = pd.read_csv("data/USA_housing.csv")
+	# Remove the index column written by older versions of this script.
+	df = df.loc[:, ~df.columns.str.startswith("Unnamed:")]
 	print("Dataset loaded from local directory")
 	print()
 
