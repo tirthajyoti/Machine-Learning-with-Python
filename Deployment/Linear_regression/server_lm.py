@@ -1,4 +1,5 @@
 import os
+from io import StringIO
 import pandas as pd
 import dill as pickle
 from flask import Flask, jsonify, request
@@ -13,7 +14,7 @@ def apicall():
 	"""
 	try:
 		test_json = request.get_json()
-		test = pd.read_json(test_json)
+		test = pd.read_json(StringIO(test_json))
 		print("The test data received are as follows...")
 		print(test)
 		print()
