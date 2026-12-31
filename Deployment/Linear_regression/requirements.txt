@@ -1,6 +1,6 @@
-numpy==1.22.0
-pandas==0.24.2
-requests==2.22.0
-scikit-learn==0.21.2
-dill==0.2.9
-flask==1.0.3
+numpy==2.6.0
+pandas==3.1.2
+requests==2.34.2
+scikit-learn==1.10.0
+dill==0.4.1
+flask==3.1.3
