@@ -3,7 +3,7 @@ pandas==0.24.2
 
 requests==2.31.0
 
-scikit-learn==0.21.2
+scikit-learn==1.5.0
 dill==0.2.9
 flask==2.3.2
 jinja2==3.1.6
